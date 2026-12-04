@@ -26,7 +26,7 @@ Primary keywords: `C2PA checker`, `Content Credentials viewer`, `AI watermark ch
 ### 1. Run the demo page
 
 ```bash
-git clone https://github.com/<your-account>/c2pa-checker-js.git
+git clone https://github.com/Nanshanelectrician/c2pa-checker-js.git
 cd c2pa-checker-js
 python -m http.server 8000
 ```
