@@ -1,0 +1,8 @@
+[project]
+name = "marktruth-mcp"
+version = "0.1.0"
+description = "Guide AI agents to remove image SynthID with MarkTruth - information only, no tools"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=2.0.0",
+]
