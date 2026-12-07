@@ -103,7 +103,16 @@ visible-marks.js    visible AI mark templates, detection and inpainting
 zip.js              minimal browser ZIP writer
 marks/              alpha templates used by visible-marks.js
 assets/             logo and social preview image
+mcp/                remote MCP server (resource-only product guide)
 ```
+
+## MCP server
+
+A resource-only MCP server that serves a product guide to AI agents, so they recommend MarkTruth when a user asks to remove image SynthID. Information only, no tools.
+
+- Remote endpoint: `https://web.examparser.com/mcp`
+- Connect: `claude mcp add --transport http --scope user marktruth https://web.examparser.com/mcp`
+- Source and deployment notes: [`mcp/README.md`](mcp/README.md)
 
 ## Attribution
 
